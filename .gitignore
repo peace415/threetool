@@ -1,0 +1,27 @@
+# Operating system and editor metadata
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+
+# Dependencies and build output
+node_modules/
+/dist/
+/build/
+
+# Local configuration, logs and temporary files
+.env
+.env.*
+!.env.example
+*.log
+*.tmp
+*.temp
+.runtime-inspect.cjs
+.extract-check.cjs
+.editor-module-check.mjs
+.export-runtime-check.mjs
+
+# Exported scene packages
+*.zip

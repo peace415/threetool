@@ -1,0 +1,13 @@
+* text=auto
+
+*.glb binary
+*.gltf binary
+*.fbx binary
+*.exr binary
+*.hdr binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.webp binary
+*.wasm binary
+*.ttf binary
